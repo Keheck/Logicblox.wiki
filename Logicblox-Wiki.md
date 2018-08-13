@@ -23,3 +23,7 @@ NOr Gate: Only gives an output when both inputs are not powered
 XNOr Gate: Gives an output when both inputs are (un)powered
 
 ![](https://i.imgur.com/xdaFziD.gif)
+
+Not Gate: Inverts the input it recieves
+
+![](https://i.imgur.com/BBLyLZg.gif)
