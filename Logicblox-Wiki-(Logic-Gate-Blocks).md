@@ -30,12 +30,12 @@ Not Gate: Inverts the input it recieves
 
 Clock: When powered, it will turn on and off in a consistent intervall
 
-![Clock](https://i.imgur.com/eBbziVT.gif)
+![](https://i.imgur.com/AAsHHLK.gif)
 
 NOr Latch: Stores a signal worth of 1Bit. The Gif explains, how you change the stored memory (left: set, right: reset)
 
-![](https://i.imgur.com/yrpREbN.gif)
+![](https://i.imgur.com/ELSKi83.gif)
 
 T Flip-Flop: Once it recieves a Signal, it gives an output as long as it recieves an input again
 
-![](https://i.imgur.com/RNRF9qw.gif)
+![](https://i.imgur.com/QyknlnZ.gif)
