@@ -32,7 +32,7 @@ Clock: When powered, it will turn on and off in a consistent intervall
 
 ![](https://i.imgur.com/AAsHHLK.gif)
 
-NOr Latch: Stores a signal worth of 1Bit. The Gif explains, how you change the stored memory (left: set, right: reset)
+NOr Latch: Stores a signal worth of 1Bit. The Gif explains, how you change the stored memory (right: set, left: reset)
 
 ![](https://i.imgur.com/ELSKi83.gif)
 
