@@ -1,0 +1,1 @@
+This part of the wiki explains everything about the latches and flip-flops. In short, these elements in circuits can save electric energy, and under certain conditions loose it again
