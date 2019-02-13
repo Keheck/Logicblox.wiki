@@ -4,6 +4,6 @@ NOr Latch: Stores a signal worth of 1Bit. The Gif explains, how you change the s
 
 ![](https://i.imgur.com/ELSKi83.gif)
 
-T Flip-Flop: Once it recieves a Signal, it gives an output as long as it recieves an input again
+T Flip-Flop: Everytime it's powered, the block will change between the states "active" and "inactive"
 
 ![](https://i.imgur.com/QyknlnZ.gif)
