@@ -7,3 +7,5 @@ Resistor: When it recieves a input from the side, it subtracts the input from th
 ![](https://i.imgur.com/xW9EQfc.gif)
 
 Redstone Bridge: Let's two lines run into eachother without powering the sides. Saves some space
+
+[Imgur](https://i.imgur.com/7BDtOUu.gifv)
