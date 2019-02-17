@@ -3,3 +3,4 @@ Welcome to the Logicblox wiki!
 List of Content:
 * [Logic Gates](https://github.com/Keheck/Logicblox/wiki/Logicblox-Wiki-(Logic-Gate-Blocks))
 * [Latches and Flip-Flops](https://github.com/Keheck/Logicblox/wiki/Flip-Flops-and-Latches)
+* [Randomizer](https://github.com/Keheck/Logicblox/wiki/Randomizer)
