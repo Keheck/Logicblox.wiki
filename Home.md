@@ -1,6 +1,7 @@
 Welcome to the Logicblox wiki!
 
-List of Content:
+How do the blocks work?
+
 * [Logic Gates](https://github.com/Keheck/Logicblox/wiki/Logic-Gates)
 * [Latches and Flip-Flops](https://github.com/Keheck/Logicblox/wiki/Flip-Flops-and-Latches)
 * [Randomizer](https://github.com/Keheck/Logicblox/wiki/Randomizer)
