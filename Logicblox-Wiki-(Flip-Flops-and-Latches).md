@@ -1,4 +1,4 @@
-This part of the wiki explains everything about the latches and flip-flops. In short, these elements in circuits can save electric energy, and under certain conditions loose it again. These properties make latches and flip-flops perfect for memory storing.
+This part of the wiki explains everything about the latches and flip-flops. In short, these elements in circuits can store electric energy, and under certain conditions loose it again. These properties make latches and flip-flops perfect for memory storing.
 
 NOr Latch: When the set input is powered (the one with an "S" on it's inputs), it will give an output. When the reset input (the one with an "R") is powered, the block is inactive again. When both inputs are powered, it's in an illegal state and won't do anything
 
