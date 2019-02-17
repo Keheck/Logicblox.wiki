@@ -1,5 +1,8 @@
 # Gates
 ## Functionality (in form of a gif)
+
+This part of the wiki explains everything about the logic gates. Logic gates are elements in circuitry, that take one or two inputs, and give an output according to thier requirements being met
+
 And Gate: The and gate only gives an output if both inputs are powered
 
 ![](https://i.imgur.com/bEsYkej.gif) 
