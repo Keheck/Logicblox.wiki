@@ -8,4 +8,4 @@ How do the blocks work?
 * [Diverse](https://github.com/Keheck/Logicblox/wiki/Diverse)
 
 Outside the mod:
-* [Config file]()
+* [Config file](https://github.com/Keheck/Logicblox/wiki/The-config-File)
