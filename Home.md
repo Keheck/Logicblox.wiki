@@ -7,5 +7,5 @@ How do the blocks work?
 * [Randomizer](https://github.com/Keheck/Logicblox/wiki/Randomizer)
 * [Diverse](https://github.com/Keheck/Logicblox/wiki/Diverse)
 
-Other;
+Other:
 * [Recipes](https://github.com/Keheck/Logicblox/wiki/Recipes)
